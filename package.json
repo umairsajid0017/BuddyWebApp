@@ -4,10 +4,10 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "bun run next build",
-    "dev": "bun run next dev --turbo",
+    "build": "node init && bun run next build",
+    "dev": "node init && bun run next dev --turbo",
     "lint": "bun run next lint",
-    "start": "bun run next start"
+    "start": "node init && bun run next start"
   },
   "dependencies": {
     "@firebase/firestore": "^4.7.5",
