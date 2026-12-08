@@ -43,7 +43,5 @@ yarn-error.log*
 
 # idea files
 .idea
-.env
-.env.*
 !.env.example
-/.vscode/
+config.bat
